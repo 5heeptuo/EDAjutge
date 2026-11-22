@@ -77,7 +77,7 @@ int main()
 
     int n, m;
 
-    while (cin >> n >> m)
+        while (cin >> n >> m)
     {
 
         Graf g(n);
