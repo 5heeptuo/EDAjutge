@@ -1,0 +1,57 @@
+<h1 id="classificació-de-rol">Classificació de rol</h1>
+<p>Simuleu un servidor de partides d’un joc de rol per a dos jugadors.
+Cada jugador té un “elo”, que és un valor més gran com més bo és. Tothom
+comença amb 1200 punts, i per molt que es perdin partides no es baixa
+mai d’aquesta quantitat. Cada vegada que es fa una partida, el guanyador
+obté 10 punts d’elo, i el perdedor en perd 10 (amb la limitació
+anterior). L’elo d’un jugador es manté quan es desconnecta del
+servidor.</p>
+<p>Hi ha aquestes instruccions:</p>
+<ul>
+<li><p>“<code>LOGIN</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+: El jugador
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+inicia una sessió. Si ja està connectat, cal ignorar la
+instrucció.</p></li>
+<li><p>“<code>LOGOUT</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+: El jugador
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+tanca la sessió. Si no està connectat, cal ignorar la
+instrucció.</p></li>
+<li><p>“<code>PLAY</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>j</mi><mn>1</mn></msub><mspace width="0.5em"></mspace><msub><mi>j</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">j_1 \enspace j_2</annotation></semantics></math>
+: Indica que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>j</mi><mn>1</mn></msub><annotation encoding="application/x-tex">j_1</annotation></semantics></math>
+ha guanyat a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>j</mi><mn>2</mn></msub><annotation encoding="application/x-tex">j_2</annotation></semantics></math>,
+amb
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>j</mi><mn>1</mn></msub><mo>≠</mo><msub><mi>j</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">j_1 \ne j_2</annotation></semantics></math>.
+Si algun dels dos jugadors no està connectat, cal ignorar la instrucció
+i escriure un missatge d’error.</p></li>
+<li><p>“<code>GET_ELO</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+: Cal escriure el jugador
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+(el qual és segur que s’ha connectat prèviament, encara que ara pot
+estar desconnectat) amb el seu elo actual.</p></li>
+</ul>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>L’entrada consisteix en diverses instruccions sobre com a molt
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>5</mn></msup><annotation encoding="application/x-tex">10^5</annotation></semantics></math>
+jugadors. Cada jugador té un nom diferent format amb lletres
+minúscules.</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada instrucció “<code>GET_ELO</code>” (i potser
+“<code>PLAY</code>”) cal escriure la sortida adequada. Al final, cal
+escriure una línia buida, la paraula “<code>RANKING</code>”, i un
+rànking ordenat decreixentment per elo (en cas d’empat, primer el nom
+més petit en ordre alfabètic) amb tots els jugadors que s’han connectat
+alguna vegada.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Enric Cusell</p>
+<p><span>Generació:</span> 2026-01-25T11:05:50.255Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

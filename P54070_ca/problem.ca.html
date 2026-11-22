@@ -1,0 +1,61 @@
+<h1 id="posició-dinserció-més-a-la-dreta">Posició d’inserció més a la
+dreta</h1>
+<p>Escriviu una funció eficient</p>
+<pre><code>    int mes_a_la_dreta(double x, const vector&lt;double&gt;&amp; v);</code></pre>
+<p>que retorni la posició més a la dreta on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+podria ser inserit en el vector ordenat
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+(afegint una posició al final de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+i movent els elements que calgui una posició cap a la dreta) de manera
+que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+romangui ordenat.</p>
+<p>Per exemple, assumiu que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+és 23. Si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+és
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>15</mn><mo>,</mo><mn>15</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>40</mn><mo>,</mo><mn>40</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[15, 15, 20, 30, 40, 40]</annotation></semantics></math>,
+hauríem d’inserir
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+a la posició 3 (entre 20 i 30), i el
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+resultant seria
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>15</mn><mo>,</mo><mn>15</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>40</mn><mo>,</mo><mn>40</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[15, 15, 20, 23, 30, 40, 40]</annotation></semantics></math>.
+Si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+és
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>17</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>35</mn><mo>,</mo><mn>42</mn><mo>,</mo><mn>42</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[17, 23, 23, 35, 42, 42]</annotation></semantics></math>,
+podríem inserir
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+a les posicions 1, 2 o 3, així que la vostra funció ha de retornar 3. Si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+és
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>9</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[3, 5, 7, 9]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+hauria de ser inserit a la posició just a la dreta del final del vector,
+això és, 4. Com a exemple final, si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+és
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>23</mn><mo>,</mo><mn>23</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[23, 23]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+hauria de ser inserit a 2.</p>
+<h2 class="unnumbered" id="precondició">Precondició</h2>
+<p>El vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+està ordenat en ordre no-decreixent.</p>
+<h2 class="unnumbered" id="observacions">Observacions</h2>
+<ul>
+<li><p>La vostra solució només pot usat la llibreria
+<code>vector</code>.</p></li>
+<li><p>Podeu escriure i usar funcions addicionals si us calen.</p></li>
+<li><p>Només cal enviar el procediment requerit; el programa principal
+serà ignorat.</p></li>
+</ul>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Salvador Roura</p>
+<p><span>Generació:</span> 2026-03-10T20:03:53.438Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
