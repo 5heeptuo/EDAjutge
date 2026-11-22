@@ -1,0 +1,87 @@
+<h1 id="k-èsim-element">K-èsim element</h1>
+<p>Usant les definicions</p>
+<pre><code>    typedef vector&lt;int&gt; VE;
+    typedef vector&lt;VE&gt; VVE;</code></pre>
+<p>implementeu una funció</p>
+<pre><code>    int k_esim(int k, const VVE&amp; V);</code></pre>
+<p>que retorni el
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-èsim
+element global (començant en u) dels elements continguts en el vector de
+vectors @V@. Sigui
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">n =</annotation></semantics></math>
+@V.size()@. Cal tenir en compte que, per a tota
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>i</mi><mo>&lt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">0 \le i &lt; n</annotation></semantics></math>,
+@V[i]@ està ordenat de petit a gran. A més, no hi ha cap element repetit
+en tot @V@.</p>
+<p>Per exemple, si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k = 5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n = 3</annotation></semantics></math>,
+i els tres vectors són</p>
+<div class="NoShortVerb">
+<p><em>V</em>[0]</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">15</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p><em>V</em>[1]</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">-5</th>
+<th style="text-align: center;">-3</th>
+<th style="text-align: center;">12</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p><em>V</em>[2]</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">20</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div>
+<p>llavors la resposta és 2, que és el cinquè element més petit de tots
+els vectors.</p>
+<p>Sigui
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><msubsup><mo>∑</mo><mn>0</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup></mrow><annotation encoding="application/x-tex">m = \sum_0^{n-1}</annotation></semantics></math>
+@V[i].size()@. Podeu suposar que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+està entre 1 i
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+està entre 2 i 500, i que algun @V[i]@ pot estar buit. Si us cal, podeu
+implementar procediments auxiliars. Tingueu en compte que, en els jocs
+de proves “grossos”,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mi mathvariant="normal">Θ</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">k = \Theta(n)</annotation></semantics></math>
+i
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi mathvariant="normal">Θ</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m = \Theta(n^2)</annotation></semantics></math>.
+La solució esperada en aquest cas té cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mrow><mi mathvariant="normal">log</mi><mo>⁡</mo></mrow><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Theta(n \log n)</annotation></semantics></math>.</p>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Només cal enviar el procediment demanat; el programa principal serà
+ignorat.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Enric Rodríguez</p>
+<p><span>Generació:</span> 2026-01-25T11:17:24.079Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
