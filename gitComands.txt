@@ -1,0 +1,15 @@
+EDAjutge — Git 日常指令（WSL / macOS 通用）
+
+【每次开始写代码前】
+cd ~/Documents/EDAjutge
+git pull
+
+【每次写完代码后】
+git add -A
+git commit -m "Update exercises"
+git push
+
+【查看有没有未保存的修改】
+git status
+
+记住：换电脑前先 push，换电脑后先 pull。
