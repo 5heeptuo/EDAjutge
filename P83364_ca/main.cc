@@ -2,12 +2,10 @@
 #include <vector>
 using namespace std;
 
-void aux1(const vector<int> &v, int d, int idx, int sol, bool ini)
+void aux1(const vector<int> &v, int d, int idx, int sol)
 {
 
     int n = v.size();
-    
-    if(ini) 
 
     if (idx == d)
     {
@@ -16,8 +14,11 @@ void aux1(const vector<int> &v, int d, int idx, int sol, bool ini)
 
     else
     {
+        int ini = 0;
+        if (idx == 0)
+            ini = 1;
 
-        for (int i = 1; i <= 9; i++)
+        for (int i = ini; i <= 9; i++)
         {
             bool valid = true;
 
@@ -30,7 +31,8 @@ void aux1(const vector<int> &v, int d, int idx, int sol, bool ini)
                 }
             }
 
-            if(valid) aux1(v, d, idx + 1, sol * 10 + i);
+            if (valid)
+                aux1(v, d, idx + 1, sol * 10 + i);
         }
     }
 }
