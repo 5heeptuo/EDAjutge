@@ -1,0 +1,29 @@
+Subconjunts (2)
+
+Feu un programa que, donats un nombre m i n paraules diferents
+s₁, …, s_(n), escrigui tots els subconjunts de m elements que es poden
+formar amb les paraules.
+
+Entrada
+
+L’entrada consisteix en dos naturals m i n, seguits de s₁, …, s_(n).
+Assumiu n > 0 i 0 ≤ m ≤ n.
+
+Sortida
+
+Escriviu tots els subconjunts de m paraules que es poden formar amb
+s₁, …, s_(n).
+
+Informació sobre el corrector
+
+Podeu escriure en qualsevol ordre tant les solucions com els elements
+dins de cada solució.
+
+Informació del problema
+
+Autoria: Salvador Roura
+
+Generació: 2026-01-25T10:18:58.408Z
+
+© Jutge.org, 2006–2026.
+https://jutge.org
