@@ -5,41 +5,73 @@
 #include <queue>
 using namespace std;
 
+typedef map<string, vector<string>> Graf;
+
+
+void topologica(const Graf &G, map<string, int> &grau, int n){
+
+    priority_queue<string, vector<string>, greater<string>> q;
+
+    for(auto p: grau){
+
+        if(p.second == 0) q.push(p.first);
+    }
+
+    string res = "";
+    int count = 0;
+
+
+    while (not q.empty())
+    {
+        string u = q.top();
+        q.pop();
+        res += u;
+        ++count;
+
+        for(string v: G.at(u)){
+
+            --grau[v];
+            if(grau[v] == 0) q.push(v);
+        }
+    }
+
+    if(count == n) cout<<res<<endl;
+    else cout<<"NO VALID ORDERING"<<endl;
+
+}
+
+
 int main(){
 
-    int n, a;
-    string s1, s2;
+    int n;
 
     while(cin>>n){
 
-        vector<string> w(n);
-        map<string, int> m;
+        Graf G;
+        map<string, int> grau;
 
         for(int i = 0; i<n; i++){
 
-            cin>>w[i];
+            string x;
+            cin>>x;
+            grau[x] = 0;
+            G[x] = vector<string>();
 
-            m[w[i]] = i;
         }
 
-        unordered_map<int, vector<int>> umap;
-        vector<int> indegree(n);
+        int m;
+        cin>>m;
 
-        cin>>a;
-        for(int i = 0; i<a; i++){
+        for(int i = 0; i<m; i++){
 
-            cin>>s1>>s2;
+            string x, y;
+            cin>>x>>y;
 
-            int u = (m.find(s1))->second;
-            int v = (m.find(s2))->second;
-
-            umap[u].push_back(v);
-            indegree[v]++;
+            G[x].push_back(y);
+            ++grau[y];
         }
 
-        
-
-        priority_queue<
-
+        topologica(G, grau, n);
     }
+
 }
