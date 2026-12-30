@@ -30,15 +30,15 @@ durant el curs.
 
 Per compilar una solució:
 
-    g++ -std=c++17 -Wall -Wextra -O2 problema.cc -o problema
+    g++ -Wall -Wextra -O2 main.cc -o main
 
 Per executar-la:
 
-    ./problema
+    ./main
 
 Per executar-la amb un fitxer d'entrada:
 
-    ./problema < input.txt
+    ./main < input.txt
 
 ## Recursos
 
