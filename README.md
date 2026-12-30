@@ -10,7 +10,6 @@ durant el curs.
 
 ## Contingut
 
-- Cerca dicotòmica
 - Divideix i venceràs
 - Estructures de dades i STL
 - Piles, cues i cues de prioritat
@@ -22,8 +21,6 @@ durant el curs.
   - Algorisme de Dijkstra
   - Arbres generadors mínims
 - Cerca exhaustiva (Backtracking)
-- Programació dinàmica
-- Algorismes voraços
 - Problemes d'exàmens d'anys anteriors
 
 ## Compilació i execució
