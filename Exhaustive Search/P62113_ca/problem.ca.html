@@ -1,0 +1,51 @@
+<h1 id="dues-monedes-de-cada-1">Dues monedes de cada (1)</h1>
+<p>Donat un nombre
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+i
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+valors diferents de monedes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mn>1</mn></msub><annotation encoding="application/x-tex">m_1</annotation></semantics></math>
+…<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mi>n</mi></msub><annotation encoding="application/x-tex">m_n</annotation></semantics></math>,
+de quantes maneres es pot aconseguir canvi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+usant cada valor com a molt dues vegades? Considereu diferents dues
+monedes amb el mateix valor.</p>
+<p>Per exemple, si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x = 4</annotation></semantics></math>
+i disposem dels dos valors 1 i 2, llavors tenim tres maneres:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><msup><mn>1</mn><mo>′</mo></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1 + 1&#39; + 2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><msup><mn>1</mn><mo>′</mo></msup><mo>+</mo><msup><mn>2</mn><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">1 + 1&#39; + 2&#39;</annotation></semantics></math>,
+i també
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><msup><mn>2</mn><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">2 + 2&#39;</annotation></semantics></math>.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>L’entrada consisteix en diversos casos. Cada cas comença amb
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+i
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+seguit de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mn>1</mn></msub><annotation encoding="application/x-tex">m_1</annotation></semantics></math>
+…<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mi>n</mi></msub><annotation encoding="application/x-tex">m_n</annotation></semantics></math>.
+Suposeu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">1 \le n \le 20</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><msub><mi>m</mi><mi>i</mi></msub><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">1 \le m_i \le x \le 1000</annotation></semantics></math>,
+i que totes les
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mi>i</mi></msub><annotation encoding="application/x-tex">m_i</annotation></semantics></math>
+són diferents.</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada cas, escriviu en ordre lexicogràfic totes les maneres
+d’aconseguir exactament canvi
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+usant cada valor com a molt dues vegades. Escriviu cada solució amb els
+valors de petit a gran. A l’hora d’ordenar els valors, suposeu
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>&lt;</mo><msup><mn>1</mn><mo>′</mo></msup><mo>&lt;</mo><mn>2</mn><mo>&lt;</mo><msup><mn>2</mn><mo>′</mo></msup><mo>&lt;</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">1 &lt; 1&#39; &lt; 2 &lt; 2&#39; &lt; \dots</annotation></semantics></math>.
+Useu “<code>1p</code>” per escriure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>1</mn><mo>′</mo></msup><annotation encoding="application/x-tex">1&#39;</annotation></semantics></math>,
+etcètera. Escriviu una línia amb 10 guions al final de cada cas.</p>
+<h2 class="unnumbered" id="pista">Pista</h2>
+<p>Un backtracking mitjanament espurgat hauria de ser suficient.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Salvador Roura</p>
+<p><span>Generació:</span> 2026-01-25T11:11:52.454Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
